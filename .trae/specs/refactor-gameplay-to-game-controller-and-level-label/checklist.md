@@ -1,0 +1,7 @@
+- [x] `Gameplay.ts` 已重命名为 `GameController.ts` 且 `.meta/uuid` 未变化（场景引用不丢失）
+- [x] 类名与 `@ccclass` 名称已改为 `GameController`
+- [x] 工程内所有 `Gameplay` 引用均已更新且无残留
+- [x] `GameController` 能从 `UI/LabelLevel` 获取 `Label` 并显示当前关卡（1-based）
+- [x] 找不到节点/组件时不抛异常
+- [x] TypeScript Diagnostics 为 0
+- [x] 自动下一关与手动切关都会更新关卡文本

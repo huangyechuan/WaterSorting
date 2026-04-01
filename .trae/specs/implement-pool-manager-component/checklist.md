@@ -1,0 +1,5 @@
+- [x] `PoolManager` 在 `onLoad()` 中为 Templates 下模板节点创建对象池（使用 `common/Pool.ts`）
+- [x] 每种模板均有对应的 `spawnXxx()` / `unspawnXxx(node)` 方法
+- [x] `unspawnXxx()` 在回收前会调用 `Tween.stopAllByTarget(node)`
+- [x] 对空节点/无效节点调用 UnSpawn 不会抛异常
+- [x] 业务调用点可正常 Spawn/UnSpawn，且编辑器诊断无新增错误

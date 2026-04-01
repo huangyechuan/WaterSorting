@@ -1,0 +1,5 @@
+- [x] Utils.ts：方法命名已更直观，且 JSDoc 覆盖边界与副作用
+- [x] ResLoader.ts：JSON 加载方法命名更直观，Promise 行为清晰且类型完整
+- [x] LocalStorage.ts 已重命名为 Setting.ts（含 `.meta`），uuid 保持不变
+- [x] Setting：读写 string/JSON 行为与 Spec 一致（defaultValue、容错、不抛异常）
+- [x] 所有引用点已更新，编辑器诊断无新增错误
